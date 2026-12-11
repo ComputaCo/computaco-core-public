@@ -1,3 +1,9 @@
+> **Consolidated into [`ComputaCo/computerworld`](https://github.com/ComputaCo/computerworld) (MIT, v0.4.0+)**
+>
+> As of December 2026, ComputaCo dissolved the open-core / closed-pro split. All 78 engine crates (including KiCad, FreeCAD, Calc/Excel, VS Code, Video Editor, Music, Maps, and all 36 synthetic-internet services), all 9 template worlds & 59 runs, local Browser Computers, and the unified Python & JS/TS SDKs now live together under MIT in **[ComputaCo/computerworld](https://github.com/ComputaCo/computerworld)**.
+>
+> This repository is kept read-only for historical commits only.
+
 # ComputerWorld
 
 A deterministic simulated computer: operating-system shells, a browser with its own HTML,
